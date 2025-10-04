@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+  	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-87348180-2"></script>
+  	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+
+		gtag('config', 'UA-87348180-2');
+	</script>
+	<meta charset="utf-8">
+	<title>Monsterhearts 2 Skin - The Knight v0.5 | Adventure For Hire</title>
+	<meta name="description" content="Monsterhearts RPG Character Skin - The Knight">
+	<meta name="author" content="Joe Fulgham">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link href="https://fonts.googleapis.com/css?family=Jolly+Lodger|Overlock" rel="stylesheet">
+	<link rel="shortcut icon" href="https://adventureforhire.com/wp-content/uploads/2016/11/cropped-header-hello.jpg"  />
+	<link rel="stylesheet" href="./css/has-float-label.css"/>
+	<meta name="twitter:card" content="summary" />
+	<meta name="twitter:title" content="Monsterhearts RPG Character Skin - The Knight" />
+	<meta name="twitter:site" content="@joefulgham" />
+	<meta name="twitter:description" content="A web based character sheet that stores and loads its data using the hashtag. Bookmark to save for later loading!" />
+	<meta name="twitter:image" content="https://sheet.adventureforhire.com/monsterhearts/images/sheet-monsterhearts-social.jpg" />
+	<meta name="twitter:image-alt" content="[Logo displayed over game artwork]" >
+	<meta property="og:image" content="https://sheet.adventureforhire.com/monsterhearts/images/sheet-monsterhearts-social.jpg">
+	<script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+	<script src="../../js/charsheet.js"></script>
+	<link rel="stylesheet" href="./css/sheet.css">
+	<!--[if lt IE 9]>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.js"></script>
+	<![endif]-->
+</head>
+
+<body>
+	<header><h1>Monsterhearts 2 Skin - The Knight</h1></header>
+	<form id="charSheet">
+		<img src="https://img.itch.zone/aW1nLzM5NjUwNjAucG5n/original/lfrvLq.png" id="charImage" />
+		<p>
+			<i>You’re a hero. The Knight in shining armour, there to save the day. How many times have you saved a friend’s ass? You’ve lost count. Point is, you’re real good at it. But you’ve got a problem, sorta. <br /><br />There’s a Dragon on the loose, now. I’m sure it’s not a big deal, right? Other people have bigger problems to worry about. Stick to what you’re good at: helping people. Even if it means you can’t help yourself.</i>
+		</p>
+		<h2>Identity</h2>
+		<label class="has-float-label">
+		<input type="text" name="charName" id="charName" placeholder="Name" list="charNames" />
+		<span>Name</span>
+		</label>
+		<datalist id="charNames">
+			<option value="Chastity">
+			<option value="Gawain">
+			<option value="Robin">
+			<option value="Percy">
+			<option value="Raseem">
+			<option value="Lance">
+			<option value="J.A.">
+			<option value="Trish">
+			<option value="Artura">
+			<option value="Kay">
+			<option value="Morgan">
+		</datalist>
+		<label class="has-float-label">
+		<input type="url" name="charPortraitURI" id="charPortraitURI" placeholder="Portrait URI" value="https://img.itch.zone/aW1nLzM5NjUwNjAucG5n/original/lfrvLq.png" data-original-value="https://img.itch.zone/aW1nLzM5NjUwNjAucG5n/original/lfrvLq.png" />
+		<span>Portrait URI</span>
+		</label>
+		Look: <input type="text" name="charLook" id="charLook" list="charLooks" placeholder=""/><br />
+		Eyes: <input type="text" name="charEye" id="charEye" list="charEyes" placeholder=""/><br />
+		Origin: <input type="text" name="charOrigin" list="charOrigins" placeholder=""/> 
+		<datalist id="charLooks">
+			<option value="brilliant">
+			<option value="strong">
+			<option value="optimistic">
+			<option value="battered">
+			<option value="suck-up">
+		</datalist>
+		<datalist id="charEyes">
+			<option value="righteous eyes">
+			<option value="unsure eyes">
+			<option value="shining eyes">
+			<option value="wrathful eyes">
+			<option value="friendly eyes">
+		</datalist>
+		<datalist id="charOrigins">
+			<option value="heraldic line">
+			<option value="sword from a tree">
+			<option value="overbearing home life">
+			<option value="chivalric romance novels">
+			<option value="LARPer">
+		</datalist>
+		<h2>Your Backstory</h2>
+		<p>You fear The Dragon. It gains 3 Strings on you. It cannot be defeated if it has Strings on you.</p>
+		<p>You see somebody else’s problems as more important than your own. Gain a String on each other.</p>
+		<div class="rTextarea">
+		<label class="has-float-label">
+			<textarea rows="2" name="stringNotes" id="stringNotes" placeholder="Strings"></textarea>
+			<span>Strings</span>
+		</label>
+		</div>
+		<h2>Darkest Self</h2>
+		<p>You don’t have a chance of slaying The Dragon. Hell, you can’t even stand your ground and face it. You’re no hero, you’re lonely, pathetic, and scared. You can’t save anyone, least of all yourself. Escape your Darkest Self by getting a clear, undeniable win, or when someone faces their own mortality because you were too scared to save them.</p>
+		<h2>Harm</h2>
+		<div><input type="checkbox" name="harmOne" id="harmOne"><input type="checkbox" name="harmTwo" id="harmTwo"><input type="checkbox" name="harmThree" id="harmThree"><input type="checkbox" name="harmFour" id="harmFour"></div>
+		<div><h2>Experience</h2>
+			<div><input type="checkbox" name="experienceOne" id="experienceOne"><input type="checkbox" name="experienceTwo" id="experienceTwo"><input type="checkbox" name="experienceThree" id="experienceThree"><input type="checkbox" name="experienceFour" id="experienceFour"><input type="checkbox" name="experienceFive" id="experienceFive"> </div>
+			<input type="checkbox" name="advanceOne" id="advanceOne">Add +1 to one of your stats<br />
+			<input type="checkbox" name="advanceTwo" id="advanceTwo"> Take another knight move<br />
+			<input type="checkbox" name="advanceThree" id="advanceThree"> Take another knight move<br />
+			<input type="checkbox" name="advanceFour" id="advanceFour"> Take a move from any Skin<br />
+			<input type="checkbox" name="advanceFive" id="advanceFive"> Take a move from any Skin<br />
+			<input type="checkbox" name="advanceSix" id="advanceSix"> You lead an <b>Honourable Order</b><br />
+		</div>
+		<h2>Conditions</h2>
+		<label class="has-float-label">
+			<textarea rows="4" name="conditionNotes" id="conditionNotes" placeholder="Conditions"></textarea>
+			<span>Conditions</span>
+		</label>
+		<h2>Stats</h2>
+		<p>Choose one stat set<br/>
+			Hot -1 Cold 1 Volatile 2 Dark -1, OR<br />
+			Hot 2 Cold -1 Volatile 1 Dark -1
+		</p>
+		<div class="labels" style="max-width: 10em;">
+			<p>Hot <input type="number" name="charHot" min="-2" max="3" value="-1" class="alignRight" /></p>
+			<p>Cold <input type="number" name="charCold" min="-2" max="3" value="-1" class="alignRight" /></p>
+			<p>Volatile <input type="number" name="charVolatile" min="-2" max="3" value="2" class="alignRight" /></p>
+			<p>Dark <input type="number" name="charDark" min="-2" max="3" value="1" class="alignRight" /></p>
+		</div>
+		<div class="moves">
+			<h2>Knight Moves</h2>
+			<p><i>You get The Dragon, and choose one more:</i></p>
+			<div class="charMove">
+				<input type="checkbox" name="moveOne" id="moveOne" checked value="The Dragon"><label for="moveOne"> The Dragon:</label> You have a Dragon in your life, some big, looming threat that you are too afraid to face. When you come in contact with The Dragon, it may give you a Condition.<br /><br />When you successfully defy, defeat, or drive off The Dragon, clear a Condition and erase 1 of its Strings on you.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveTwo" id="moveTwo" value="Dragonslayer"><label for="moveTwo"> Dragonslayer:</label> When you face down a threat in someone else’s life, add 1 to your rolls and harm.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveThree" id="moveThree" value="Can't Save Everyone"><label for="moveThree"> Can't Save Everyone:</label> When someone gets hurt because you were too busy to help them, mark experience and they take a String on you.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveFour" id="moveFour" value="In Shining Armour"><label for="moveFour"> In Shining Armour:</label> 
+				You have a suit of ‘armour’ that is e.g. a costume, cardboard, sports equipment, or biker gear.<br /><br /> When you wear your armour, all harm you suffer is reduced by 1, and nobody can take advantage of your Conditions when trying to harm you.
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveFour" id="moveFour" value="Martyr"><label for="moveFive"> Martyr:</label> When someone with Strings on you is about to take harm, you can show up in the nick of time to protect them. You take the harm instead, and gain a String on them. 
+			</div>
+			<div class="charMove">
+				<input type="checkbox" name="moveFour" id="moveFour" value="Righteous Cause"><label for="moveSix"> Righteous Cause:</label> When you declare your intentions to someone, ask them if you are on the right path. If they answer yes, they take a String on you and you take 1 Forward. Otherwise, they can give you a Condition. 
+			</div>
+		</div>
+		<h2>Sex Move</h2>
+		<p>When you have sex with someone, ask them if they feel like you have things worse than they do. If they say that you do, mark experience, but The Dragon gains a String on you. If they say you don’t, take a String on each other.</p>
+		<h2>Playing The Knight</h2>
+		<p>Self-sacrificing, heroic, caring, and frightened. The Knight is threatened by something powerful and dangerous that they can’t face, in part because they can’t or won’t put themselves first. They could save everyone, but they can’t save themselves.</p>
+		<p>The two stat lines for The Knight let you choose between harsh and measured (Volatile 2 and Cold 1) or overly friendly (Hot 2 and Volatile 1). The Knight is woefully unprepared to face the reality of how bleak the world can get, hence their low Dark.</p>
+		<p><i>The Dragon</i> is the core of The Knight’s playbook, and what specifically it is can drastically change the themes and scope of The Knight’s story. A literal dragon or other monster is certainly an option, but a helicopter parent, concerns about your sexuality, or the looming threat of college are all also options. Work with your MC to determine whether you want the threat to be supernatural, mundane, or a mix of both!</p>
+		<p><i>Dragonslayer</i> allows you to face down threats to the lives of others, but not to whatever threatens your own life. However, if someone is threatening you and your little sister, that’s enough for you to pull a beatdown on them. A threat to someone’s life doesn’t literally have to mean they’ll die; it could mean getting grounded for an entire year, being horribly cursed, or being forced to keep living with an awful family.</p>
+	<h2>Notes</h2>
+				<textarea rows=8 name="charNotes" style="width: 100%;"></textarea>
+	</form>
+	<div class="credits">
+		Monsterhearts 2 RPG <a href="https://sheet.adventureforhire.com/">Skin</a> - Save and Bookmark to store your character.<br />by <a href="https://joefulgham.com/">Joe Fulgham</a> / <a href="https://adventureforhire.com/">Adventure For Hire</a><br />Twitter: <a href="https://twitter.com/joefulgham/">@joefulgham</a> | Facebook: <a href="https://www.facebook.com/joefulgham/">/joefulgham</a> | Twitch: <a href="https://www.twitch.tv/joefulgham/">joefulgham</a> | PayPal: <a href="https://paypal.me/joefulgham">joefulgham</a> | <a href="https://ko-fi.com/joefulgham/">Buy me a coffee</a><br />
+		Get <a href="https://buriedwithoutceremony.com/monsterhearts">Monsterhearts 2 here</a>!
+	</div>
+
+</body>
+</html>
